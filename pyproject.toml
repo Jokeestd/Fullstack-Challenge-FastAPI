@@ -1,0 +1,26 @@
+[project]
+name = "notification-management-app-api-services"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Joel Quispe", email = "165697910+zeal-joel-quispe@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.162.0",
+    "psycopg[binary]>=3.3.10",
+    "pydantic-settings>=2.16.2",
+    "sqlalchemy>=2.1.10",
+]
+
+[tool.uv.build-backend]
+module-name = "app"
+
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.fastapi]
+entrypoint = "app.main:app"
